@@ -13,7 +13,7 @@ Transformar qualquer tema em uma trilha de estudo útil, mesmo quando um modelo 
 ## A solução
 
 ```mermaid
-flowchart LR
+flowchart TD
     T[Tema do aluno] --> P[Prompt por categoria]
     P --> W[Camada única de IA]
     W --> A[Provedor principal]
